@@ -1,0 +1,19 @@
+SOUND EFFECTS
+
+RacketHit.ogg
+  Title:   Tennis smash
+  Author:  gprosser
+  Source:  https://freesound.org/s/412863/
+  License: Creative Commons 0 (CC0)
+
+Goal.mp3
+  Title:   Level Up
+  Author:  tithuh
+  Source:  https://pixabay.com (ID: 523643)
+  License: Pixabay Content License
+
+Victory.mp3
+  Title:   Gaming Victory
+  Author:  eaglaxle
+  Source:  https://pixabay.com (ID: 464016)
+  License: Pixabay Content License

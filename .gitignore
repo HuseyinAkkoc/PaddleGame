@@ -136,3 +136,7 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+/Assets/Audio/Goal.mp3
+/Assets/Audio/Goal.mp3.meta
+/Assets/Audio/Victory.mp3
+/Assets/Audio/Victory.mp3.meta
